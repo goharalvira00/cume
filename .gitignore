@@ -1,0 +1,34 @@
+# Maven
+target/
+*.class
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE - VS Code
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cucumber Reports
+target/cucumber-reports.html
+target/surefire-reports/
+
+# WebDriverManager
+.wdm/
